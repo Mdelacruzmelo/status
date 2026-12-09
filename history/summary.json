@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 3017,
     "timeDay": 2498,
-    "timeWeek": 2442,
+    "timeWeek": 2489,
     "timeMonth": 2384,
     "timeYear": 3017,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 329,
     "timeDay": 377,
-    "timeWeek": 358,
+    "timeWeek": 383,
     "timeMonth": 335,
     "timeYear": 329,
     "dailyMinutesDown": {}
@@ -40,17 +40,17 @@
     "url": "https://api.arqland.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.arqland.com.ico",
     "slug": "arqland-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
-    "time": 2472,
-    "timeDay": 4104,
-    "timeWeek": 6605,
-    "timeMonth": 5694,
-    "timeYear": 2472,
+    "time": 2446,
+    "timeDay": 2088,
+    "timeWeek": 5440,
+    "timeMonth": 5512,
+    "timeYear": 2446,
     "dailyMinutesDown": {
       "2026-10-18": 283
     }
