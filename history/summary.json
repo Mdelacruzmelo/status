@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 3007,
-    "timeDay": 2161,
-    "timeWeek": 2448,
-    "timeMonth": 2440,
-    "timeYear": 3007,
+    "time": 3002,
+    "timeDay": 2570,
+    "timeWeek": 2380,
+    "timeMonth": 2437,
+    "timeYear": 3002,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 327,
-    "timeDay": 204,
-    "timeWeek": 360,
-    "timeMonth": 326,
-    "timeYear": 327,
+    "time": 329,
+    "timeDay": 470,
+    "timeWeek": 350,
+    "timeMonth": 335,
+    "timeYear": 329,
     "dailyMinutesDown": {}
   },
   {
@@ -41,19 +41,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.arqland.com.ico",
     "slug": "arqland-api",
     "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "59.34%",
-    "uptimeWeek": "94.19%",
-    "uptimeMonth": "98.66%",
-    "uptimeYear": "99.31%",
-    "time": 2420,
-    "timeDay": 76,
-    "timeWeek": 4844,
-    "timeMonth": 5511,
-    "timeYear": 2420,
+    "uptime": "98.04%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "77.99%",
+    "uptimeMonth": "94.94%",
+    "uptimeYear": "98.04%",
+    "time": 2395,
+    "timeDay": 100,
+    "timeWeek": 1693,
+    "timeMonth": 5183,
+    "timeYear": 2395,
     "dailyMinutesDown": {
       "2026-10-18": 283,
-      "2026-12-09": 586
+      "2026-12-10": 839,
+      "2026-12-09": 1379
     }
   }
 ]
