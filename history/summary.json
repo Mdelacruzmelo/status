@@ -5,19 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/arqland.com.ico",
     "slug": "arqland-web-publica",
     "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "95.85%",
-    "uptimeMonth": "99.04%",
-    "uptimeYear": "99.73%",
-    "time": 2880,
-    "timeDay": 1267,
-    "timeWeek": 2194,
-    "timeMonth": 2361,
-    "timeYear": 2880,
+    "uptime": "99.38%",
+    "uptimeDay": "63.25%",
+    "uptimeWeek": "90.60%",
+    "uptimeMonth": "97.84%",
+    "uptimeYear": "99.38%",
+    "time": 2855,
+    "timeDay": 222,
+    "timeWeek": 1947,
+    "timeMonth": 2293,
+    "timeYear": 2855,
     "dailyMinutesDown": {
       "2026-12-26": 418,
-      "2026-12-27": 1
+      "2026-12-28": 343,
+      "2026-12-27": 186
     }
   },
   {
@@ -26,18 +27,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.arqland.com.ico",
     "slug": "arqland-panel-de-admin",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 324,
-    "timeDay": 228,
-    "timeWeek": 275,
-    "timeMonth": 309,
-    "timeYear": 324,
+    "uptime": "99.65%",
+    "uptimeDay": "63.26%",
+    "uptimeWeek": "94.75%",
+    "uptimeMonth": "98.79%",
+    "uptimeYear": "99.65%",
+    "time": 322,
+    "timeDay": 112,
+    "timeWeek": 250,
+    "timeMonth": 306,
+    "timeYear": 322,
     "dailyMinutesDown": {
-      "2026-12-27": 0
+      "2026-12-28": 343,
+      "2026-12-27": 186
     }
   },
   {
@@ -46,16 +48,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.arqland.com.ico",
     "slug": "arqland-api",
     "status": "down",
-    "uptime": "83.16%",
-    "uptimeDay": "99.99%",
+    "uptime": "82.87%",
+    "uptimeDay": "63.28%",
     "uptimeWeek": "16.93%",
-    "uptimeMonth": "42.00%",
-    "uptimeYear": "83.16%",
-    "time": 2046,
-    "timeDay": 1478,
-    "timeWeek": 630,
-    "timeMonth": 2589,
-    "timeYear": 2046,
+    "uptimeMonth": "40.79%",
+    "uptimeYear": "82.87%",
+    "time": 2030,
+    "timeDay": 191,
+    "timeWeek": 641,
+    "timeMonth": 2448,
+    "timeYear": 2030,
     "dailyMinutesDown": {
       "2026-10-18": 283,
       "2026-12-26": 988,
@@ -76,7 +78,8 @@
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1379,
-      "2026-12-27": 0
+      "2026-12-28": 343,
+      "2026-12-27": 185
     }
   }
 ]
